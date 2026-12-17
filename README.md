@@ -16,10 +16,19 @@ composer install
 npm install
 cp .env.example .env
 php artisan key:generate
-php artisan migrate
+php artisan migrate --seed
 npm run build
 php artisan serve
 ```
+
+## Akun Bawaan (Seeder)
+
+Menjalankan `php artisan db:seed` (atau `php artisan migrate --seed`) membuat akun uji berikut:
+
+| Email | Password |
+| :--- | :--- |
+| `admin@example.com` | `password` |
+| `user@example.com` | `password` |
 
 ## Pengujian
 
